@@ -1,0 +1,54 @@
+modLoader="javafml"
+# [47,) accepts javafml "47" (Forge 47.x reports this)
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="evil_eye_evilcraft_addon"
+version="${mod_version}"
+displayName="Evil Eye EvilCraft Addon"
+# logoFile="logo.png"
+authors="Extra_special_K, Manialate, TWGMike"
+description='''
+Evil Eye – EvilCraft Addon adds a Curios monocle that controls Vengeance Spirits. Spirits only spawn near players who choose to wear the Evil Eye, keeping the chaos opt-in instead of server-wide. It introduces a dedicated Monocle slot, renders on the player’s face, and includes config options for spawn radius and visual alignment. Built for Creatopia Unbound, but free for anyone to use.
+'''
+
+[[dependencies.evil_eye_evilcraft_addon]]
+modId="forge"
+mandatory=true
+# Forge 47.4.0 and up (47.4.x, 47.5.x, etc.)
+versionRange="[47.4.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.evil_eye_evilcraft_addon]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.evil_eye_evilcraft_addon]]
+modId="evilcraft"
+mandatory=true
+versionRange="[1.2.30,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.evil_eye_evilcraft_addon]]
+modId="cyclopscore"
+mandatory=true
+versionRange="[1.19.5,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.evil_eye_evilcraft_addon]]
+modId="curios"
+mandatory=true
+versionRange="[5.14.1,)"
+ordering="NONE"
+side="BOTH"
+
+
+
+
