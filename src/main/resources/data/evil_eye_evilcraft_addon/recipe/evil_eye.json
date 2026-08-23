@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ISI",
+    "G G",
+    "ICI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": [
+      { "item": "minecraft:spider_eye" },
+      { "item": "minecraft:ender_eye" }
+    ],
+    "G": [
+      { "tag": "c:glass_blocks" },
+      { "item": "minecraft:glass" }
+    ],
+    "C": {
+      "item": "evilcraft:dark_gem_crushed"
+    }
+  },
+  "result": {
+    "id": "evil_eye_evilcraft_addon:evil_eye",
+    "count": 1
+  }
+}

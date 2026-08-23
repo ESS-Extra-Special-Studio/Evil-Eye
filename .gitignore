@@ -1,0 +1,11 @@
+.gradle/
+build/
+run/
+runs/
+out/
+.idea/
+*.iml
+.cursor/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+

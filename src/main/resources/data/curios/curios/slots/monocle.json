@@ -1,0 +1,8 @@
+{
+  "size": 1,
+  "order": 25,
+  "icon": "evil_eye_evilcraft_addon:slot/curio_slot_monacle",
+  "validators": [
+    "curios:tag"
+  ]
+}
